@@ -563,6 +563,13 @@
   };
   initParticles();
 
+  /* ---------- Âge de la maison : calculé depuis l'année de fondation ---------- */
+  $$('[data-since]').forEach((el) => {
+    const years = new Date().getFullYear() - parseInt(el.dataset.since, 10);
+    el.dataset.target = years;
+    el.textContent = years;
+  });
+
   /* ---------- Année du footer ---------- */
   $('.js-year').textContent = new Date().getFullYear();
 

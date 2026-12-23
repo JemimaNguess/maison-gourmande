@@ -174,6 +174,8 @@ abbr[title] { text-decoration: none; color: var(--gold); }
 
 /* Mots découpés par JS pour l'animation de révélation */
 .split-line { display: inline-block; overflow: hidden; vertical-align: top; padding: .1em 0 .08em; margin: -.1em 0 -.08em; }
+/* Marge basse élargie : les jambages (g, p, q…) ne sont plus coupés par le masque */
+.split-line { padding: .1em .08em .26em; margin: -.1em -.08em -.26em; }
 .split-word { display: inline-block; will-change: transform; }
 
 .lead {
@@ -448,6 +450,7 @@ abbr[title] { text-decoration: none; color: var(--gold); }
   letter-spacing: -.035em;
 }
 .hero__title-line { display: block; overflow: hidden; padding: .12em 0 .08em; margin: -.12em 0 -.08em; }
+.hero__title-line { padding-bottom: .26em; margin-bottom: -.26em; }
 .hero__title-line:nth-child(2) { padding-left: clamp(0rem, 9vw, 9rem); }
 .hero__title-word { display: inline-block; }
 .hero__title em { color: #f4cdd3; }
@@ -1173,6 +1176,8 @@ abbr[title] { text-decoration: none; color: var(--gold); }
 }
 
 @media (max-width: 768px) {
+  /* « Défiler » masqué : il touchait le bouton du hero sur petit écran */
+  .scroll-indicator { display: none; }
   .badge-rotate { right: .8rem; top: -2rem; }
   .manifeste__float--1 { top: 3%; left: -1.5rem; }
   .manifeste__float--2 { bottom: 2%; right: -1.5rem; }
@@ -1193,7 +1198,6 @@ abbr[title] { text-decoration: none; color: var(--gold); }
   .gesture--2 { width: 80%; margin-left: auto; }
   .maison__img--small { grid-column: 4 / -1; }
   .maison__img--wide { grid-column: 1 / -1; }
-  .scroll-indicator { display: none; }
 }
 
 /* Écrans peu hauts (paysage mobile) */
@@ -1226,3 +1230,7 @@ abbr[title] { text-decoration: none; color: var(--gold); }
   .savoir__step { position: static; opacity: 1; visibility: visible; transform: none; }
   .savoir__progress { display: none; }
 }
+
+/* Lien vers l'autrice du projet (pied de page) */
+.site-footer__author { color: var(--rose); background: linear-gradient(var(--rose), var(--rose)) 0 100% / 0 1px no-repeat; transition: background-size .5s var(--ease-out); }
+.site-footer__author:hover { background-size: 100% 1px; }
