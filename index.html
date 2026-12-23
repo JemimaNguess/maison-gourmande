@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Gourmande — Pâtisserie artisanale à Abidjan</title>
+  <meta name="description" content="Maison Gourmande, maison de pâtisserie artisanale haut de gamme à Abidjan (Cocody) : entremets, macarons, viennoiseries, tartes et créations signatures façonnées à la main.">
+  <meta name="theme-color" content="#1E130D">
+  <meta property="og:title" content="Maison Gourmande — Le goût de l'exception">
+  <meta property="og:description" content="Pâtisserie artisanale haut de gamme à Abidjan. Créations de saison, cacao ivoirien et savoir-faire français.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <!-- Polices : Cormorant Garamond (serif éditoriale) + Manrope (sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://videos.pexels.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+  <!-- Sprite d'icônes SVG réutilisables -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-logo" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width=".5" stroke-dasharray="1 2.4"/>
+      <text x="24" y="30.5" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="currentColor">MG</text>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8.5c0-.3.2-.5.5-.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pinterest" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 9.5c-1 3-1.8 7-2.8 11M10.3 13c.4 1 1.3 1.6 2.4 1.6 2 0 3.3-1.8 3.3-4.1 0-2.3-1.8-3.9-4.2-3.9C9 6.6 7.8 8.5 7.8 10c0 .9.3 1.6.9 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.2 3.1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 8.5c0 3.4 3 6.5 6.5 6.5l1-1.4-2-1-1 .8c-1-.4-2.4-1.8-2.8-2.8l.8-1-1-2-1.5.9Z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5Z" fill="currentColor"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <!-- Lien d'évitement (accessibilité clavier) -->
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- Barre de progression de lecture -->
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
+
+  <!-- ============ PRÉCHARGEUR ============ -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__logo"><use href="#i-logo"/></svg>
+      <p class="preloader__name">Maison Gourmande</p>
+      <div class="preloader__bar"><span class="preloader__progress"></span></div>
+      <p class="preloader__count"><span class="js-count">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- ============ CURSEUR PERSONNALISÉ (bureau uniquement) ============ -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"><span class="cursor__label"></span></div>
+  </div>
+
+  <!-- ============ EN-TÊTE / NAVIGATION ============ -->
+  <header class="site-header" id="haut">
+    <div class="site-header__inner">
+      <a class="brand" href="#accueil" aria-label="Maison Gourmande — retour à l'accueil">
+        <svg class="brand__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand__text">
+          <span class="brand__name">Maison Gourmande</span>
+          <span class="brand__tag">Pâtisserie · Abidjan</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="#maison">La Maison</a></li>
+          <li><a class="main-nav__link" href="#creations">Créations</a></li>
+          <li><a class="main-nav__link" href="#savoir-faire">Savoir-faire</a></li>
+          <li><a class="main-nav__link" href="#signatures">Signatures</a></li>
+          <li><a class="main-nav__link" href="#galerie">Galerie</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--ghost site-header__cta" href="#contact">Commander</a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Ouvrir le menu">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu mobile plein écran -->
+  <div class="mobile-menu" id="menu-mobile" aria-hidden="true">
+    <div class="mobile-menu__bg"></div>
+    <nav class="mobile-menu__nav" aria-label="Navigation mobile">
+      <ul>
+        <li><a class="mobile-menu__link" href="#maison" style="--i:0"><span>01</span>La Maison</a></li>
+        <li><a class="mobile-menu__link" href="#creations" style="--i:1"><span>02</span>Créations</a></li>
+        <li><a class="mobile-menu__link" href="#savoir-faire" style="--i:2"><span>03</span>Savoir-faire</a></li>
+        <li><a class="mobile-menu__link" href="#signatures" style="--i:3"><span>04</span>Signatures</a></li>
+        <li><a class="mobile-menu__link" href="#galerie" style="--i:4"><span>05</span>Galerie</a></li>
+        <li><a class="mobile-menu__link" href="#contact" style="--i:5"><span>06</span>Contact</a></li>
+      </ul>
+      <div class="mobile-menu__foot">
+        <p>Rue des Jardins, Deux-Plateaux — Cocody, Abidjan</p>
+        <a href="tel:+2252722000000">+225 27 22 00 00 00</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="contenu">
+
+    <!-- ============ A. HERO ============ -->
+    <section class="hero" id="accueil" aria-label="Accueil">
+      <div class="hero__media">
+        <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+               poster="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=70"
+               data-src-desktop="https://videos.pexels.com/video-files/12678033/12678033-hd_1920_1080_24fps.mp4"
+               data-src-mobile="https://videos.pexels.com/video-files/12678033/12678033-hd_1280_720_24fps.mp4"
+               aria-hidden="true"></video>
+        <div class="hero__overlay"></div>
+        <!-- Poudre de sucre et pétales animés (canvas) -->
+        <canvas class="hero__particles" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow"><span class="line"></span>Pâtisserie fine · Abidjan · depuis 1987</p>
+        <h1 class="hero__title" aria-label="Le goût de l'exception.">
+          <span class="hero__title-line"><span class="hero__title-word">Le goût</span></span>
+          <span class="hero__title-line"><span class="hero__title-word"><em>de l'<span class="shimmer">exception.</span></em></span></span>
+        </h1>
+        <p class="hero__subtitle">Des créations façonnées à la main, au rythme des saisons,<br class="hide-mobile"> par des artisans passionnés au cœur de Cocody, à Abidjan.</p>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="#creations" data-cursor="Découvrir">
+            <span>Découvrir nos créations</span>
+            <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <button class="hero__video-toggle" type="button" aria-label="Mettre la vidéo en pause" aria-pressed="false">
+        <svg class="icon-pause" aria-hidden="true"><use href="#i-pause"/></svg>
+        <svg class="icon-play" aria-hidden="true"><use href="#i-play"/></svg>
+      </button>
+
+      <a class="scroll-indicator" href="#maison" aria-label="Défiler vers la section La Maison">
+        <span class="scroll-indicator__text">Défiler</span>
+        <span class="scroll-indicator__track"><span class="scroll-indicator__thumb"></span></span>
+      </a>
+    </section>
+
+    <!-- Bandeau défilant -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__row">
+        <div class="marquee__track">
+          <span>Entremets</span><i>✦</i><span>Macarons</span><i>✦</i><span>Viennoiseries</span><i>✦</i><span>Tartes de saison</span><i>✦</i><span>Chocolat grand cru</span><i>✦</i>
+          <span>Entremets</span><i>✦</i><span>Macarons</span><i>✦</i><span>Viennoiseries</span><i>✦</i><span>Tartes de saison</span><i>✦</i><span>Chocolat grand cru</span><i>✦</i>
+        </div>
+      </div>
+      <div class="marquee__row marquee__row--rose">
+        <div class="marquee__track marquee__track--reverse">
+          <span>Cacao de Soubré</span><i>❀</i><span>Fait main à Abidjan</span><i>❀</i><span>Ananas de Bonoua</span><i>❀</i><span>Coco de Grand-Bassam</span><i>❀</i><span>Bissap &amp; gingembre</span><i>❀</i>
+          <span>Cacao de Soubré</span><i>❀</i><span>Fait main à Abidjan</span><i>❀</i><span>Ananas de Bonoua</span><i>❀</i><span>Coco de Grand-Bassam</span><i>❀</i><span>Bissap &amp; gingembre</span><i>❀</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ B. NOTRE MAISON ============ -->
+    <section class="maison section" id="maison" aria-labelledby="maison-titre">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>01 — Notre Maison</p>
+          <h2 class="display-title" id="maison-titre" data-split>
+            Une maison où la <em>patience</em> se déguste.
+          </h2>
+        </header>
+
+        <div class="maison__grid">
+          <figure class="maison__img maison__img--main" data-cursor="Atelier">
+            <div class="img-reveal">
+              <img data-speed="0.12"
+                   src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1000&q=75"
+                   srcset="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1000&q=75 1000w, https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1500&q=75 1500w"
+                   sizes="(max-width: 768px) 100vw, 55vw"
+                   alt="Le comptoir de la boutique garni de pains et de viennoiseries du jour" loading="lazy" width="1000" height="1250">
+            </div>
+            <figcaption>Le comptoir de la boutique, Cocody</figcaption>
+            <!-- Badge circulaire qui tourne au scroll -->
+            <div class="badge-rotate" aria-hidden="true">
+              <svg class="badge-rotate__text" viewBox="0 0 200 200">
+                <defs><path id="badge-cercle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+                <text><textPath href="#badge-cercle">Fait main à Abidjan ✦ Depuis 1987 ✦ Fait main à Abidjan ✦ Depuis 1987 ✦</textPath></text>
+              </svg>
+              <svg class="badge-rotate__logo"><use href="#i-logo"/></svg>
+            </div>
+          </figure>
+
+          <div class="maison__text">
+            <p class="lead" data-reveal>
+              Fondée en 1987 par Aya Koffi et Antoine Delorme, Maison Gourmande est née d'une conviction simple : une pâtisserie d'exception commence toujours par un geste juste et un ingrédient choisi.
+            </p>
+            <p data-reveal>
+              Dans notre atelier de Cocody, douze artisans perpétuent chaque matin les recettes de la maison tout en les réinventant. Cacao fin de Soubré, ananas de Bonoua, mangues de Korhogo, vanille de Madagascar et beurre AOP : rien n'est laissé au hasard.
+            </p>
+            <p data-reveal>
+              Notre philosophie tient en trois mots — <strong>exigence, saisonnalité, émotion</strong>. Chaque création doit raconter une histoire et laisser un souvenir.
+            </p>
+            <ul class="stats" aria-label="La Maison en chiffres">
+              <li class="stats__item" data-reveal>
+                <span class="stats__value"><span class="js-counter" data-target="37">37</span></span>
+                <span class="stats__label">années de savoir-faire</span>
+              </li>
+              <li class="stats__item" data-reveal>
+                <span class="stats__value"><span class="js-counter" data-target="12">12</span></span>
+                <span class="stats__label">artisans pâtissiers</span>
+              </li>
+              <li class="stats__item" data-reveal>
+                <span class="stats__value"><span class="js-counter" data-target="64">64</span></span>
+                <span class="stats__label">créations par saison</span>
+              </li>
+            </ul>
+          </div>
+
+          <figure class="maison__img maison__img--small" data-cursor="Geste">
+            <div class="img-reveal">
+              <img data-speed="0.14"
+                   src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=700&q=75"
+                   srcset="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=450&q=75 450w, https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=700&q=75 700w"
+                   sizes="(max-width: 768px) 60vw, 25vw"
+                   alt="Mains d'un artisan pétrissant une pâte sur un plan de travail fariné" loading="lazy" width="700" height="900">
+            </div>
+            <figcaption>Le pétrissage, chaque matin à 4 h</figcaption>
+          </figure>
+
+          <figure class="maison__img maison__img--wide" data-cursor="Fournée">
+            <div class="img-reveal">
+              <img data-speed="0.1"
+                   src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=1000&q=75"
+                   srcset="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=1000&q=75 1000w"
+                   sizes="(max-width: 768px) 100vw, 40vw"
+                   alt="Croissants dorés tout juste sortis du four, alignés sur une plaque" loading="lazy" width="1000" height="700">
+            </div>
+            <figcaption>Première fournée de croissants</figcaption>
+          </figure>
+
+          <blockquote class="maison__quote" data-reveal>
+            <p>« Le sucre n'est qu'un prétexte. Ce que nous servons, c'est un instant. »</p>
+            <cite>Aya Koffi, cheffe pâtissière fondatrice</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SAVEURS DE CÔTE D'IVOIRE (texte révélé au scroll) ============ -->
+    <section class="manifeste" aria-labelledby="manifeste-titre">
+      <img class="manifeste__float manifeste__float--1" src="https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=500&q=75" alt="" loading="lazy" width="500" height="500" aria-hidden="true">
+      <img class="manifeste__float manifeste__float--2" src="https://images.unsplash.com/photo-1626803775151-61d756612f97?auto=format&fit=crop&w=500&q=75" alt="" loading="lazy" width="500" height="500" aria-hidden="true">
+      <img class="manifeste__float manifeste__float--3" src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=500&q=75" alt="" loading="lazy" width="500" height="500" aria-hidden="true">
+      <div class="container manifeste__inner">
+        <h2 class="eyebrow manifeste__eyebrow" id="manifeste-titre">Saveurs de Côte d'Ivoire</h2>
+        <p class="manifeste__text" data-scrub-words>
+          Du cacao fin de Soubré à l'ananas de Bonoua, de la mangue de Korhogo à la noix de coco de Grand-Bassam, nous sublimons les trésors de Côte d'Ivoire avec la rigueur de la pâtisserie française.
+        </p>
+        <ul class="manifeste__chips" aria-label="Nos ingrédients ivoiriens">
+          <li>Cacao de Soubré</li>
+          <li>Ananas de Bonoua</li>
+          <li>Mangue de Korhogo</li>
+          <li>Coco de Grand-Bassam</li>
+          <li>Bissap &amp; gingembre</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ C. NOS CRÉATIONS ============ -->
+    <section class="creations section section--dark" id="creations" aria-labelledby="creations-titre">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>02 — Nos Créations</p>
+            <h2 class="display-title" id="creations-titre" data-split>La carte <em>de saison</em></h2>
+          </div>
+          <p class="section-head__intro" data-reveal>Gâteaux, macarons, viennoiseries, tartes, entremets et desserts individuels : explorez nos créations du moment, disponibles en boutique et sur commande via WhatsApp.</p>
+        </header>
+
+        <div class="filters" role="toolbar" aria-label="Filtrer les créations par catégorie">
+          <button class="filters__btn is-active" type="button" data-filter="all" aria-pressed="true">Toutes</button>
+          <button class="filters__btn" type="button" data-filter="gateaux" aria-pressed="false">Gâteaux</button>
+          <button class="filters__btn" type="button" data-filter="macarons" aria-pressed="false">Macarons</button>
+          <button class="filters__btn" type="button" data-filter="viennoiseries" aria-pressed="false">Viennoiseries</button>
+          <button class="filters__btn" type="button" data-filter="tartes" aria-pressed="false">Tartes</button>
+          <button class="filters__btn" type="button" data-filter="entremets" aria-pressed="false">Entremets</button>
+          <button class="filters__btn" type="button" data-filter="individuels" aria-pressed="false">Desserts individuels</button>
+        </div>
+        <p class="filters__status visually-hidden" aria-live="polite"></p>
+
+        <ul class="products" id="liste-creations">
+          <li class="product" data-category="gateaux">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=75" alt="Gâteau au chocolat nappé d'un glaçage brillant et de rosaces de ganache" loading="lazy" width="700" height="875">
+                <span class="product__tag">Gâteau</span>
+                <span class="product__badge">Best-seller</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Le Grand Cru</h3>
+                <p class="product__desc">Biscuit moelleux, ganache montée au cacao fin de Soubré 70 %, glaçage miroir.</p>
+                <div class="product__foot">
+                  <p class="product__price">32&#8239;000&nbsp;FCFA<span>6 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Le%20Grand%20Cru%20%286%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Le Grand Cru » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="gateaux">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=700&q=75" alt="Gâteau d'anniversaire rose à coulure de glaçage et vermicelles colorés" loading="lazy" width="700" height="875">
+                <span class="product__tag">Gâteau</span>
+                <span class="product__badge">Nouveau</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Le Rose d'Abidjan</h3>
+                <p class="product__desc">Génoise vanille, crème légère à la fraise, coulure rose et éclats de meringue.</p>
+                <div class="product__foot">
+                  <p class="product__price">35&#8239;000&nbsp;FCFA<span>8 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Le%20Rose%20d%27Abidjan%20%288%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Le Rose d'Abidjan » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="macarons">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=700&q=75" alt="Assortiment de macarons aux couleurs pastel disposés en rangées" loading="lazy" width="700" height="875">
+                <span class="product__tag">Macarons</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Coffret Pastel</h3>
+                <p class="product__desc">Douze macarons : pistache, rose-litchi, citron vert, caramel au beurre salé.</p>
+                <div class="product__foot">
+                  <p class="product__price">15&#8239;000&nbsp;FCFA<span>12 pièces</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Coffret%20Pastel%20%2812%20pi%C3%A8ces%29." target="_blank" rel="noopener" aria-label="Commander « Coffret Pastel » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="macarons">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=700&q=75" alt="Pile de macarons pastel rose, vert et jaune" loading="lazy" width="700" height="875">
+                <span class="product__tag">Macarons</span>
+                <span class="product__badge">Saveur locale</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Trio Coco-Passion</h3>
+                <p class="product__desc">Coque coco de Grand-Bassam, ganache fruit de la passion et pointe de citron vert.</p>
+                <div class="product__foot">
+                  <p class="product__price">8&#8239;000&nbsp;FCFA<span>6 pièces</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Trio%20Coco-Passion%20%286%20pi%C3%A8ces%29." target="_blank" rel="noopener" aria-label="Commander « Trio Coco-Passion » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="viennoiseries">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=75" alt="Croissants feuilletés saupoudrés de sucre glace sur une ardoise sombre" loading="lazy" width="700" height="875">
+                <span class="product__tag">Viennoiserie</span>
+                <span class="product__badge">Best-seller</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Croissant de la Maison</h3>
+                <p class="product__desc">Feuilletage pur beurre AOP, 72 heures de fermentation lente.</p>
+                <div class="product__foot">
+                  <p class="product__price">1&#8239;000&nbsp;FCFA<span>pièce</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Croissant%20de%20la%20Maison%20%28pi%C3%A8ce%29." target="_blank" rel="noopener" aria-label="Commander « Croissant de la Maison » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="viennoiseries">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=75" alt="Roulés à la cannelle dorés vus du dessus" loading="lazy" width="700" height="875">
+                <span class="product__tag">Viennoiserie</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Roulé Cannelle</h3>
+                <p class="product__desc">Pâte briochée, cannelle de Ceylan et sucre muscovado, glaçage léger.</p>
+                <div class="product__foot">
+                  <p class="product__price">1&#8239;500&nbsp;FCFA<span>pièce</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Roul%C3%A9%20Cannelle%20%28pi%C3%A8ce%29." target="_blank" rel="noopener" aria-label="Commander « Roulé Cannelle » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="tartes">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=700&q=75" alt="Tarte au citron couronnée d'une meringue italienne dorée au chalumeau" loading="lazy" width="700" height="875">
+                <span class="product__tag">Tarte</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Citron Meringuée</h3>
+                <p class="product__desc">Pâte sablée, crémeux citron vert, meringue italienne flambée minute.</p>
+                <div class="product__foot">
+                  <p class="product__price">22&#8239;000&nbsp;FCFA<span>6 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Citron%20Meringu%C3%A9e%20%286%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Citron Meringuée » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="tartes">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&w=700&q=75" alt="Tartelettes aux fruits frais vues du dessus" loading="lazy" width="700" height="875">
+                <span class="product__tag">Tarte</span>
+                <span class="product__badge">Saveur locale</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Tartelettes Exotiques</h3>
+                <p class="product__desc">Crème d'amande, ananas de Bonoua, mangue et fruits de la passion glacés.</p>
+                <div class="product__foot">
+                  <p class="product__price">3&#8239;500&nbsp;FCFA<span>pièce</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Tartelettes%20Exotiques%20%28pi%C3%A8ce%29." target="_blank" rel="noopener" aria-label="Commander « Tartelettes Exotiques » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="entremets">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1611293388250-580b08c4a145?auto=format&fit=crop&w=700&q=75" alt="Fraisier aux fraises fraîches et mousseline, nappé d'un miroir rose" loading="lazy" width="700" height="875">
+                <span class="product__tag">Entremets</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Fraisier</h3>
+                <p class="product__desc">Fraises fraîches, crème mousseline vanille, biscuit joconde et miroir fraise.</p>
+                <div class="product__foot">
+                  <p class="product__price">38&#8239;000&nbsp;FCFA<span>8 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Fraisier%20%288%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Fraisier » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="entremets">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1602351447937-745cb720612f?auto=format&fit=crop&w=700&q=75" alt="Entremets chocolat praliné recouvert de coulures de chocolat et de perles croustillantes" loading="lazy" width="700" height="875">
+                <span class="product__tag">Entremets</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Praliné Noisette</h3>
+                <p class="product__desc">Mousse lait-noisette, croustillant feuilleté, glaçage rocher au cacao ivoirien.</p>
+                <div class="product__foot">
+                  <p class="product__price">40&#8239;000&nbsp;FCFA<span>8 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Pralin%C3%A9%20Noisette%20%288%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Praliné Noisette » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="individuels">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=75" alt="Verrine au chocolat avec couches de crème, biscuit et sauce chocolat" loading="lazy" width="700" height="875">
+                <span class="product__tag">Individuel</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Verrine Trois Chocolats</h3>
+                <p class="product__desc">Crémeux noir, mousse lait, chantilly ivoire et éclats de biscuit cacao.</p>
+                <div class="product__foot">
+                  <p class="product__price">4&#8239;500&nbsp;FCFA<span>pièce</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Verrine%20Trois%20Chocolats%20%28pi%C3%A8ce%29." target="_blank" rel="noopener" aria-label="Commander « Verrine Trois Chocolats » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product" data-category="individuels">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=700&q=75" alt="Cupcakes surmontés d'une crème rose poudré" loading="lazy" width="700" height="875">
+                <span class="product__tag">Individuel</span>
+                <span class="product__badge">Nouveau</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Cupcakes Rose Bonbon</h3>
+                <p class="product__desc">Biscuit vanille, crème au beurre framboise-rose et perles de sucre.</p>
+                <div class="product__foot">
+                  <p class="product__price">2&#8239;500&nbsp;FCFA<span>pièce</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Cupcakes%20Rose%20Bonbon%20%28pi%C3%A8ce%29." target="_blank" rel="noopener" aria-label="Commander « Cupcakes Rose Bonbon » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="gateaux">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=75" alt="Part de gâteau à étages garnie de framboises fraîches et de crème vanille" loading="lazy" width="700" height="875">
+                <span class="product__tag">Gâteau</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Framboisier Vanille</h3>
+                <p class="product__desc">Génoise légère, crème diplomate vanille Bourbon et framboises fraîches.</p>
+                <div class="product__foot">
+                  <p class="product__price">28&#8239;000&nbsp;FCFA<span>6 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Framboisier%20Vanille%20%286%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Framboisier Vanille » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="gateaux">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?auto=format&fit=crop&w=700&q=75" alt="Part de gâteau au chocolat à étages sur une assiette blanche" loading="lazy" width="700" height="875">
+                <span class="product__tag">Gâteau</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Nuit Cacao</h3>
+                <p class="product__desc">Six couches de biscuit cacao et crémeux chocolat noir, fruits rouges.</p>
+                <div class="product__foot">
+                  <p class="product__price">30&#8239;000&nbsp;FCFA<span>8 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Nuit%20Cacao%20%288%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Nuit Cacao » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="macarons">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1528975604071-b4dc52a2d18c?auto=format&fit=crop&w=700&q=75" alt="Pyramide de macarons colorés posée sur un rondin de bois" loading="lazy" width="700" height="875">
+                <span class="product__tag">Macarons</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">La Pyramide</h3>
+                <p class="product__desc">Pièce montée de macarons assortis, idéale pour mariages et cocktails.</p>
+                <div class="product__foot">
+                  <p class="product__price">35&#8239;000&nbsp;FCFA<span>30 pièces</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20La%20Pyramide%20%2830%20pi%C3%A8ces%29." target="_blank" rel="noopener" aria-label="Commander « La Pyramide » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="macarons">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1558024920-b41e1887dc32?auto=format&fit=crop&w=700&q=75" alt="Macarons vert pistache, rose et blanc empilés" loading="lazy" width="700" height="875">
+                <span class="product__tag">Macarons</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Rose-Litchi</h3>
+                <p class="product__desc">Coque rose poudré, ganache litchi, cœur de framboise et eau de rose.</p>
+                <div class="product__foot">
+                  <p class="product__price">8&#8239;500&nbsp;FCFA<span>6 pièces</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Rose-Litchi%20%286%20pi%C3%A8ces%29." target="_blank" rel="noopener" aria-label="Commander « Rose-Litchi » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="viennoiseries">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?auto=format&fit=crop&w=700&q=75" alt="Plateau de pains au chocolat dorés alignés en rangées" loading="lazy" width="700" height="875">
+                <span class="product__tag">Viennoiserie</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Pain au Chocolat</h3>
+                <p class="product__desc">Deux barres de chocolat noir ivoirien 64 %, feuilletage croustillant.</p>
+                <div class="product__foot">
+                  <p class="product__price">1&#8239;200&nbsp;FCFA<span>pièce</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Pain%20au%20Chocolat%20%28pi%C3%A8ce%29." target="_blank" rel="noopener" aria-label="Commander « Pain au Chocolat » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="viennoiseries">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=700&q=75" alt="Panier de viennoiseries et pains dorés" loading="lazy" width="700" height="875">
+                <span class="product__tag">Viennoiserie</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Panier du Matin</h3>
+                <p class="product__desc">Assortiment de croissants, pains au chocolat, brioches et pains aux raisins.</p>
+                <div class="product__foot">
+                  <p class="product__price">12&#8239;000&nbsp;FCFA<span>10 pièces</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Panier%20du%20Matin%20%2810%20pi%C3%A8ces%29." target="_blank" rel="noopener" aria-label="Commander « Panier du Matin » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="tartes">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1626803775151-61d756612f97?auto=format&fit=crop&w=700&q=75" alt="Tarte au chocolat brillante décorée de fruits et pistaches" loading="lazy" width="700" height="875">
+                <span class="product__tag">Tarte</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Tarte Chocolat Grand Cru</h3>
+                <p class="product__desc">Sablé cacao, ganache onctueuse au cacao de Soubré, fleur de sel.</p>
+                <div class="product__foot">
+                  <p class="product__price">25&#8239;000&nbsp;FCFA<span>6 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Tarte%20Chocolat%20Grand%20Cru%20%286%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Tarte Chocolat Grand Cru » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="tartes">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=700&q=75" alt="Tartelettes aux fruits rouges sur une table blanche" loading="lazy" width="700" height="875">
+                <span class="product__tag">Tarte</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Tartelettes Fruits Rouges</h3>
+                <p class="product__desc">Pâte sucrée, crème vanille et fruits rouges frais nappés.</p>
+                <div class="product__foot">
+                  <p class="product__price">4&#8239;000&nbsp;FCFA<span>pièce</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Tartelettes%20Fruits%20Rouges%20%28pi%C3%A8ce%29." target="_blank" rel="noopener" aria-label="Commander « Tartelettes Fruits Rouges » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="entremets">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1562440499-64c9a111f713?auto=format&fit=crop&w=700&q=75" alt="Entremets rose décoré de macarons et de coulures blanches" loading="lazy" width="700" height="875">
+                <span class="product__tag">Entremets</span>
+                <span class="product__badge">Nouveau</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Rose-Framboise</h3>
+                <p class="product__desc">Mousse rose et litchi, insert framboise, macarons et perles dorées.</p>
+                <div class="product__foot">
+                  <p class="product__price">42&#8239;000&nbsp;FCFA<span>8 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Rose-Framboise%20%288%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Rose-Framboise » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="entremets">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=75" alt="Part de cheesecake nappée de myrtilles" loading="lazy" width="700" height="875">
+                <span class="product__tag">Entremets</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Cheesecake Myrtille</h3>
+                <p class="product__desc">Fromage frais vanillé, base sablée au beurre, nappage myrtille.</p>
+                <div class="product__foot">
+                  <p class="product__price">30&#8239;000&nbsp;FCFA<span>8 parts</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Cheesecake%20Myrtille%20%288%20parts%29." target="_blank" rel="noopener" aria-label="Commander « Cheesecake Myrtille » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="individuels">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=75" alt="Panna cotta individuelles en pots de verre surmontées de fraises fraîches" loading="lazy" width="700" height="875">
+                <span class="product__tag">Individuel</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Panna Cotta Fraise</h3>
+                <p class="product__desc">Crème infusée à la fève tonka, coulis et fraises fraîches.</p>
+                <div class="product__foot">
+                  <p class="product__price">3&#8239;500&nbsp;FCFA<span>pièce</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Panna%20Cotta%20Fraise%20%28pi%C3%A8ce%29." target="_blank" rel="noopener" aria-label="Commander « Panna Cotta Fraise » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="product product--extra" data-category="individuels">
+            <article>
+              <div class="product__media" data-cursor="Voir">
+                <img src="https://images.unsplash.com/photo-1578775887804-699de7086ff9?auto=format&fit=crop&w=700&q=75" alt="Part de cheesecake surmontée d'un coulis de fruits rouges" loading="lazy" width="700" height="875">
+                <span class="product__tag">Individuel</span>
+                <span class="product__badge">Saveur locale</span>
+              </div>
+              <div class="product__body">
+                <h3 class="product__name">Cheesecake Bissap</h3>
+                <p class="product__desc">Cheesecake individuel, gelée de bissap et framboises, sablé breton.</p>
+                <div class="product__foot">
+                  <p class="product__price">4&#8239;000&nbsp;FCFA<span>pièce</span></p>
+                  <a class="product__order" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20commander%20%3A%20Cheesecake%20Bissap%20%28pi%C3%A8ce%29." target="_blank" rel="noopener" aria-label="Commander « Cheesecake Bissap » sur WhatsApp (nouvel onglet)">
+                    Commander <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+        <div class="products__more">
+          <button class="btn btn--ghost-light js-more" type="button" aria-expanded="false" aria-controls="liste-creations">
+            <span class="btn__label">Voir toutes les créations (24)</span>
+            <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+          <p class="products__note">Prix en francs CFA, TTC. Commande conseillée 48 h à l'avance pour les gâteaux et entremets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ D. NOTRE SAVOIR-FAIRE ============ -->
+    <section class="savoir" id="savoir-faire" aria-labelledby="savoir-titre">
+      <!-- Partie épinglée : vidéo plein écran + textes synchronisés au scroll -->
+      <div class="savoir__stage">
+        <div class="savoir__media">
+          <video class="savoir__video" muted loop playsinline preload="none"
+                 poster="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=1600&q=70"
+                 data-src-desktop="https://videos.pexels.com/video-files/8478029/8478029-hd_1920_1080_24fps.mp4"
+                 data-src-mobile="https://videos.pexels.com/video-files/8478029/8478029-hd_1280_720_24fps.mp4"
+                 aria-hidden="true"></video>
+          <div class="savoir__overlay"></div>
+        </div>
+
+        <div class="savoir__content container">
+          <p class="eyebrow eyebrow--light">03 — Notre Savoir-faire</p>
+          <h2 class="savoir__title" id="savoir-titre">Le geste,<br><em>avant tout.</em></h2>
+
+          <ol class="savoir__steps">
+            <li class="savoir__step is-active">
+              <span class="savoir__num">I</span>
+              <h3>La sélection</h3>
+              <p>Des producteurs que nous connaissons par leur prénom. Chaque ingrédient est goûté, comparé, choisi.</p>
+            </li>
+            <li class="savoir__step">
+              <span class="savoir__num">II</span>
+              <h3>La patience</h3>
+              <p>Pâtes reposées une nuit entière, pralinés torréfiés lentement, crèmes maturées 24 heures.</p>
+            </li>
+            <li class="savoir__step">
+              <span class="savoir__num">III</span>
+              <h3>La précision</h3>
+              <p>Au gramme et au degré près. La rigueur du geste au service de l'équilibre des saveurs.</p>
+            </li>
+            <li class="savoir__step">
+              <span class="savoir__num">IV</span>
+              <h3>L'émotion</h3>
+              <p>La touche finale, posée à la main, juste avant que la création ne rejoigne la vitrine.</p>
+            </li>
+          </ol>
+
+          <div class="savoir__progress" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
+
+      <!-- Gros plans sur les gestes -->
+      <div class="gestures container">
+        <figure class="gesture gesture--1">
+          <div class="gesture__media">
+            <video muted loop playsinline preload="none"
+                   poster="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70"
+                   data-src-desktop="https://videos.pexels.com/video-files/8626673/8626673-hd_1280_720_25fps.mp4"
+                   data-src-mobile="https://videos.pexels.com/video-files/8626673/8626673-hd_1280_720_25fps.mp4"
+                   aria-hidden="true"></video>
+          </div>
+          <figcaption><span>01</span> Fleurer le plan de travail, premier geste de la journée.</figcaption>
+        </figure>
+        <figure class="gesture gesture--2">
+          <div class="gesture__media">
+            <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=800&q=75" alt="Pâtissier pochant des rosaces de crème sur un gâteau à étages" loading="lazy" width="800" height="1000">
+          </div>
+          <figcaption><span>02</span> Pocher la crème, rosace après rosace, d'un seul mouvement.</figcaption>
+        </figure>
+        <figure class="gesture gesture--3">
+          <div class="gesture__media">
+            <video muted loop playsinline preload="none"
+                   poster="https://images.unsplash.com/photo-1562440499-64c9a111f713?auto=format&fit=crop&w=800&q=70"
+                   data-src-desktop="https://videos.pexels.com/video-files/4109931/4109931-hd_1280_720_30fps.mp4"
+                   data-src-mobile="https://videos.pexels.com/video-files/4109931/4109931-hd_1280_720_30fps.mp4"
+                   aria-hidden="true"></video>
+          </div>
+          <figcaption><span>03</span> Lisser le glaçage, jusqu'à la perfection du miroir.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ E. CRÉATIONS SIGNATURES (défilement horizontal) ============ -->
+    <section class="signatures section--dark" id="signatures" aria-labelledby="signatures-titre">
+      <div class="signatures__pin">
+        <div class="signatures__track">
+          <div class="signatures__intro">
+            <p class="eyebrow eyebrow--light">04 — Créations Signatures</p>
+            <h2 class="display-title display-title--light" id="signatures-titre">Quatre <em>icônes</em> de la Maison.</h2>
+            <p>Les créations qui ont fait notre réputation. Revisitées chaque année, jamais remplacées.</p>
+            <span class="signatures__hint" aria-hidden="true">Faites défiler <svg><use href="#i-arrow"/></svg></span>
+          </div>
+
+          <article class="signature">
+            <div class="signature__media" data-cursor="Signature">
+              <img src="https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?auto=format&fit=crop&w=1100&q=78" alt="Fondant au chocolat noir nappé d'un filet de chocolat coulant sur fond sombre" loading="lazy" width="1100" height="1375">
+            </div>
+            <div class="signature__info">
+              <span class="signature__num">N°01</span>
+              <h3 class="signature__name">Le Fondant Noir</h3>
+              <p>Notre création fondatrice depuis 1987. Cacao fin de Soubré 75 %, cœur coulant tiède, fleur de sel.</p>
+              <p class="signature__price">6&#8239;000&nbsp;FCFA <span>· individuel</span></p>
+            </div>
+          </article>
+
+          <article class="signature">
+            <div class="signature__media" data-cursor="Signature">
+              <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=1100&q=78" alt="Forêt-noire à étages de biscuit chocolat, crème et cerises griottes" loading="lazy" width="1100" height="1375">
+            </div>
+            <div class="signature__info">
+              <span class="signature__num">N°02</span>
+              <h3 class="signature__name">La Forêt-Noire Revisitée</h3>
+              <p>Biscuit cacao imbibé au kirsch d'Alsace, chantilly mascarpone, griottes confites maison.</p>
+              <p class="signature__price">42&#8239;000&nbsp;FCFA <span>· 8 parts</span></p>
+            </div>
+          </article>
+
+          <article class="signature">
+            <div class="signature__media" data-cursor="Signature">
+              <img src="https://images.unsplash.com/photo-1559620192-032c4bc4674e?auto=format&fit=crop&w=1100&q=78" alt="Gâteau blanc décoré de mûres et de fleurs violettes sur un présentoir vert d'eau" loading="lazy" width="1100" height="1375">
+            </div>
+            <div class="signature__info">
+              <span class="signature__num">N°03</span>
+              <h3 class="signature__name">Bissap &amp; Mûre</h3>
+              <p>Mousse légère au fromage frais, compotée de mûres et gelée de bissap infusée au gingembre.</p>
+              <p class="signature__price">38&#8239;000&nbsp;FCFA <span>· 8 parts</span></p>
+            </div>
+          </article>
+
+          <article class="signature">
+            <div class="signature__media" data-cursor="Signature">
+              <img src="https://images.unsplash.com/photo-1488477304112-4944851de03d?auto=format&fit=crop&w=1100&q=78" alt="Gâteau nu garni de crème et couronné d'oranges sanguines confites" loading="lazy" width="1100" height="1375">
+            </div>
+            <div class="signature__info">
+              <span class="signature__num">N°04</span>
+              <h3 class="signature__name">Agrumes &amp; Miel</h3>
+              <p>Sablé breton, crème légère au miel de Korhogo, oranges rôties et zestes de citron vert.</p>
+              <p class="signature__price">36&#8239;000&nbsp;FCFA <span>· 6 parts</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ F. GALERIE IMMERSIVE ============ -->
+    <section class="galerie section" id="galerie" aria-labelledby="galerie-titre">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-reveal>05 — Galerie</p>
+          <h2 class="display-title" id="galerie-titre" data-split>Instants <em>sucrés</em></h2>
+          <p class="section-head__intro" data-reveal>Un regard dans les coulisses de l'atelier et de la boutique. Cliquez sur une image pour l'agrandir.</p>
+        </header>
+
+        <div class="mosaic">
+          <button class="mosaic__item mosaic__item--a" type="button" data-speed="0.04" data-cursor="Agrandir"
+                  data-full="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=1800&q=80">
+            <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=800&q=75" alt="Croissants dorés en vitrine sous une lumière tamisée" loading="lazy" width="800" height="1000">
+          </button>
+          <button class="mosaic__item mosaic__item--b" type="button" data-speed="-0.06" data-cursor="Agrandir"
+                  data-full="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=1800&q=80">
+            <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=900&q=75" alt="Part de gâteau à étages café et chocolat avec copeaux de chocolat" loading="lazy" width="900" height="600">
+          </button>
+          <button class="mosaic__item mosaic__item--c" type="button" data-speed="0.1" data-cursor="Agrandir"
+                  data-full="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=1800&q=80">
+            <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=700&q=75" alt="Pain de campagne tranché sur une planche en bois" loading="lazy" width="700" height="900">
+          </button>
+          <button class="mosaic__item mosaic__item--d" type="button" data-speed="-0.06" data-cursor="Agrandir"
+                  data-full="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1800&q=80">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=75" alt="Carrés de brownie au chocolat empilés" loading="lazy" width="700" height="700">
+          </button>
+          <button class="mosaic__item mosaic__item--e" type="button" data-speed="0.1" data-cursor="Agrandir"
+                  data-full="https://images.unsplash.com/photo-1557925923-cd4648e211a0?auto=format&fit=crop&w=1800&q=80">
+            <img src="https://images.unsplash.com/photo-1557925923-cd4648e211a0?auto=format&fit=crop&w=1000&q=75" alt="Mains présentant un gâteau chocolat et crème décoré de biscuits" loading="lazy" width="1000" height="700">
+          </button>
+          <button class="mosaic__item mosaic__item--f" type="button" data-speed="0.04" data-cursor="Agrandir"
+                  data-full="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1800&q=80">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=75" alt="Miches de pain au levain farinées accompagnées d'épis de blé" loading="lazy" width="700" height="900">
+          </button>
+          <button class="mosaic__item mosaic__item--g" type="button" data-speed="-0.06" data-cursor="Agrandir"
+                  data-full="https://images.unsplash.com/photo-1612201142855-7873bc1661b4?auto=format&fit=crop&w=1800&q=80">
+            <img src="https://images.unsplash.com/photo-1612201142855-7873bc1661b4?auto=format&fit=crop&w=800&q=75" alt="Macarons rose poudré et ruban de satin" loading="lazy" width="800" height="800">
+          </button>
+          <button class="mosaic__item mosaic__item--h" type="button" data-speed="0.1" data-cursor="Agrandir"
+                  data-full="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=1800&q=80">
+            <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=800&q=75" alt="Pièce montée blanche décorée de fruits rouges et de lumières" loading="lazy" width="800" height="1000">
+          </button>
+          <div class="mosaic__note">
+            <p>Chaque jour, une nouvelle création sort de l'atelier.</p>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Suivre l'atelier sur Instagram <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox de la galerie -->
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image agrandie" hidden>
+      <button class="lightbox__close" type="button" aria-label="Fermer l'image"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Image précédente"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+        <figcaption class="lightbox__caption"></figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Image suivante"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+    </div>
+
+    <!-- ============ G. CONTACT ============ -->
+    <section class="contact section section--dark" id="contact" aria-labelledby="contact-titre">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow eyebrow--light" data-reveal>06 — Contact</p>
+          <h2 class="display-title display-title--light" id="contact-titre" data-split>Passez nous <em>voir.</em></h2>
+          <p class="contact__lead" data-reveal>Une commande spéciale, une pièce montée, un événement ? Écrivez-nous, nous vous répondons sous 24 heures.</p>
+
+          <dl class="contact__details">
+            <div data-reveal>
+              <dt>Adresse</dt>
+              <dd><address>Rue des Jardins, Deux-Plateaux<br>Cocody — Abidjan</address></dd>
+            </div>
+            <div data-reveal>
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+2252722000000">+225 27 22 00 00 00</a><br><a href="https://wa.me/2250700000000" target="_blank" rel="noopener">+225 07 00 00 00 00 (WhatsApp)</a></dd>
+            </div>
+            <div data-reveal>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:bonjour@maison-gourmande.ci">bonjour@maison-gourmande.ci</a></dd>
+            </div>
+            <div data-reveal>
+              <dt>Horaires</dt>
+              <dd>
+                <ul class="hours">
+                  <li><span>Mardi – Samedi</span><span>7 h 30 – 20 h</span></li>
+                  <li><span>Dimanche</span><span>8 h – 14 h</span></li>
+                  <li><span>Lundi</span><span>Fermé</span></li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="contact__actions" data-reveal>
+            <a class="btn btn--whatsapp" href="https://wa.me/2250700000000?text=Bonjour%20Maison%20Gourmande%2C%20je%20souhaite%20passer%20une%20commande." target="_blank" rel="noopener">
+              <svg class="btn__icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              <span>Écrire sur WhatsApp</span>
+            </a>
+            <ul class="socials" aria-label="Réseaux sociaux">
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (nouvel onglet)"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+              <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (nouvel onglet)"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+              <li><a href="https://www.pinterest.fr/" target="_blank" rel="noopener" aria-label="Pinterest (nouvel onglet)"><svg aria-hidden="true"><use href="#i-pinterest"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="contact-form" novalidate aria-labelledby="form-titre" data-reveal>
+          <h3 class="contact-form__title" id="form-titre">Envoyer un message</h3>
+          <p class="contact-form__note">Les champs marqués d'un <abbr title="obligatoire">*</abbr> sont obligatoires.</p>
+
+          <div class="field">
+            <input class="field__input" type="text" id="nom" name="nom" autocomplete="name" placeholder=" " required minlength="2" aria-describedby="nom-erreur">
+            <label class="field__label" for="nom">Nom complet <abbr title="obligatoire">*</abbr></label>
+            <p class="field__error" id="nom-erreur" aria-live="polite"></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <input class="field__input" type="email" id="email" name="email" autocomplete="email" placeholder=" " required aria-describedby="email-erreur">
+              <label class="field__label" for="email">Adresse e-mail <abbr title="obligatoire">*</abbr></label>
+              <p class="field__error" id="email-erreur" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <input class="field__input" type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder=" " aria-describedby="telephone-erreur">
+              <label class="field__label" for="telephone">Téléphone</label>
+              <p class="field__error" id="telephone-erreur" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field field--select">
+            <select class="field__input" id="objet" name="objet" required aria-describedby="objet-erreur">
+              <option value="" selected disabled hidden></option>
+              <option value="commande">Commande spéciale</option>
+              <option value="evenement">Événement / réception</option>
+              <option value="mariage">Pièce montée de mariage</option>
+              <option value="information">Demande d'information</option>
+            </select>
+            <label class="field__label" for="objet">Objet de votre demande <abbr title="obligatoire">*</abbr></label>
+            <p class="field__error" id="objet-erreur" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <textarea class="field__input field__input--area" id="message" name="message" rows="4" placeholder=" " required minlength="20" maxlength="800" aria-describedby="message-erreur message-compteur"></textarea>
+            <label class="field__label" for="message">Votre message <abbr title="obligatoire">*</abbr></label>
+            <p class="field__counter" id="message-compteur"><span class="js-char-count">0</span> / 800</p>
+            <p class="field__error" id="message-erreur" aria-live="polite"></p>
+          </div>
+
+          <div class="field field--check">
+            <input type="checkbox" id="consentement" name="consentement" required aria-describedby="consentement-erreur">
+            <label for="consentement">J'accepte que mes informations soient utilisées pour répondre à ma demande. <abbr title="obligatoire">*</abbr></label>
+            <p class="field__error" id="consentement-erreur" aria-live="polite"></p>
+          </div>
+
+          <button class="btn btn--gold contact-form__submit" type="submit">
+            <span class="btn__label">Envoyer le message</span>
+            <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+
+          <div class="form-success" role="status" aria-live="polite" hidden>
+            <svg class="form-success__icon" aria-hidden="true"><use href="#i-logo"/></svg>
+            <p class="form-success__title">Merci, <span class="js-success-name"></span>.</p>
+            <p>Votre message a bien été pris en compte. Notre équipe vous répondra sous 24 heures.</p>
+            <button class="btn btn--ghost-light js-form-reset" type="button">Envoyer un autre message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ H. FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__big" aria-hidden="true">Maison Gourmande</div>
+
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="brand brand--footer" href="#accueil" aria-label="Maison Gourmande — retour en haut de page">
+            <svg class="brand__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+            <span class="brand__text">
+              <span class="brand__name">Maison Gourmande</span>
+              <span class="brand__tag">Pâtisserie · Abidjan</span>
+            </span>
+          </a>
+          <p>Pâtisserie artisanale haut de gamme depuis 1987. Créations façonnées à la main à Cocody, au cœur d'Abidjan.</p>
+        </div>
+
+        <nav class="site-footer__col" aria-label="Navigation du pied de page">
+          <h3>Explorer</h3>
+          <ul>
+            <li><a href="#maison">La Maison</a></li>
+            <li><a href="#creations">Nos Créations</a></li>
+            <li><a href="#savoir-faire">Savoir-faire</a></li>
+            <li><a href="#signatures">Signatures</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="site-footer__col">
+          <h3>La boutique</h3>
+          <address>
+            Rue des Jardins, Deux-Plateaux<br>Cocody — Abidjan<br>
+            <a href="tel:+2252722000000">+225 27 22 00 00 00</a><br>
+            <a href="mailto:bonjour@maison-gourmande.ci">bonjour@maison-gourmande.ci</a>
+          </address>
+          <p class="site-footer__hours">Mar – Sam · 7 h 30 – 20 h<br>Dim · 8 h – 14 h</p>
+        </div>
+
+        <div class="site-footer__col">
+          <h3>Suivez-nous</h3>
+          <ul class="socials socials--footer">
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (nouvel onglet)"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (nouvel onglet)"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+            <li><a href="https://www.pinterest.fr/" target="_blank" rel="noopener" aria-label="Pinterest (nouvel onglet)"><svg aria-hidden="true"><use href="#i-pinterest"/></svg></a></li>
+            <li><a href="https://wa.me/2250700000000" target="_blank" rel="noopener" aria-label="WhatsApp (nouvel onglet)"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span class="js-year">2026</span> Maison Gourmande</p>
+        <a class="back-to-top" href="#accueil">Retour en haut <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
